@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "nodemon src/index.js",
+    "build": "echo \"Server build ready\"",
     "start": "node src/index.js",
     "seed": "node src/seed/seed.js",
     "lint": "eslint src"
