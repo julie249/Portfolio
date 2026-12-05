@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07080d"/>
+      <stop offset="55%" stop-color="#0f121d"/>
+      <stop offset="100%" stop-color="#14182b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f43f5e"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="980" cy="140" r="240" fill="#f43f5e" fill-opacity="0.16"/>
+  <circle cx="220" cy="540" r="220" fill="#22d3ee" fill-opacity="0.12"/>
+  <rect x="80" y="75" width="1040" height="525" rx="28" fill="#0b0f1c" stroke="url(#accent)" stroke-opacity="0.45" stroke-width="2"/>
+  <circle cx="128" cy="115" r="7" fill="#fb7185"/>
+  <circle cx="152" cy="115" r="7" fill="#fbbf24"/>
+  <circle cx="176" cy="115" r="7" fill="#34d399"/>
+  <rect x="120" y="165" width="300" height="390" rx="18" fill="#13192b" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect x="448" y="165" width="300" height="390" rx="18" fill="#13192b" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect x="776" y="165" width="300" height="390" rx="18" fill="#13192b" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect x="144" y="195" width="140" height="16" rx="8" fill="#f43f5e" fill-opacity="0.7"/>
+  <rect x="144" y="232" width="252" height="74" rx="12" fill="#1e2640"/>
+  <rect x="144" y="322" width="252" height="74" rx="12" fill="#1e2640"/>
+  <rect x="472" y="195" width="140" height="16" rx="8" fill="#22d3ee" fill-opacity="0.7"/>
+  <rect x="472" y="232" width="252" height="96" rx="12" fill="#1e2640"/>
+  <rect x="472" y="346" width="252" height="74" rx="12" fill="#1e2640"/>
+  <rect x="800" y="195" width="160" height="16" rx="8" fill="url(#accent)"/>
+  <rect x="800" y="232" width="252" height="140" rx="12" fill="#1e2640"/>
+  <text x="120" y="640" fill="#94a3b8" font-family="monospace" font-size="20">ILLUSTRATIVE CONCEPT • DISASTER MATE — DISASTER PREPAREDNESS & WEATHER HUB (Weather + MERN)</text>
+</svg>

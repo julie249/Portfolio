@@ -1,0 +1,157 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 3603 >>
+stream
+BT
+/F2 18 Tf
+1 0 0 1 42 755 Tm
+(JULIE KUMARI) Tj
+/F1 9.5 Tf
+1 0 0 1 42 732.5 Tm
+(LinkedIn: linkedin.com/in/julie-kumari-765693360 | GitHub: github.com/julie249) Tj
+/F1 9.5 Tf
+1 0 0 1 42 718.5 Tm
+(Email: rai.julie.993@gmail.com | Mobile: +91-9102940897 | Punjab, India) Tj
+/F1 6 Tf
+1 0 0 1 42 704.5 Tm
+( ) Tj
+/F2 12 Tf
+1 0 0 1 42 694 Tm
+(SKILLS) Tj
+/F1 9.5 Tf
+1 0 0 1 42 677.5 Tm
+(- Languages: C, C++, JavaScript) Tj
+/F1 9.5 Tf
+1 0 0 1 42 663.5 Tm
+(- Frameworks/Libraries: React.js, Node.js, Express.js, Tailwind CSS, HTML5, CSS3) Tj
+/F1 9.5 Tf
+1 0 0 1 42 649.5 Tm
+(- Databases: MongoDB, MySQL, PostgreSQL) Tj
+/F1 9.5 Tf
+1 0 0 1 42 635.5 Tm
+(- Tools & Technologies: Git, GitHub, REST APIs) Tj
+/F1 9.5 Tf
+1 0 0 1 42 621.5 Tm
+(- CS Fundamentals: Data Structures & Algorithms, OOP, DBMS) Tj
+/F1 9.5 Tf
+1 0 0 1 42 607.5 Tm
+(- Soft Skills: Problem-Solving, Teamwork, Adaptability, Critical Thinking) Tj
+/F1 6 Tf
+1 0 0 1 42 593.5 Tm
+( ) Tj
+/F2 12 Tf
+1 0 0 1 42 583 Tm
+(PROJECTS) Tj
+/F2 10 Tf
+1 0 0 1 42 566.5 Tm
+(SyncBoard - Real-Time Team Collaboration & Project Management Platform \(Aug 2026 - Sept 2026\)) Tj
+/F1 9 Tf
+1 0 0 1 42 552 Tm
+(- Collaborative workspaces, Kanban boards and task management using MERN stack.) Tj
+/F1 9 Tf
+1 0 0 1 42 538.5 Tm
+(- JWT authentication, bcrypt password hashing, and RBAC for secure workspace management.) Tj
+/F1 9 Tf
+1 0 0 1 42 525 Tm
+(- Socket.IO real-time sync & @dnd-kit Kanban boards \(assignments, comments, checklists, tags\).) Tj
+/F1 9 Tf
+1 0 0 1 42 511.5 Tm
+(- Tech Stack: React.js, Node.js, Express.js, MongoDB, Socket.IO, JWT, Tailwind CSS) Tj
+/F1 4 Tf
+1 0 0 1 42 498 Tm
+( ) Tj
+/F2 10 Tf
+1 0 0 1 42 489.5 Tm
+(Trip-Pulse - Smart Travel Itinerary Generator \(Mar 2026 - May 2026\)) Tj
+/F1 9 Tf
+1 0 0 1 42 475 Tm
+(- Personalized day-wise travel plans from destination, budget, duration and preferences.) Tj
+/F1 9 Tf
+1 0 0 1 42 461.5 Tm
+(- Integrated Grok API for context-aware recommendations, activities and estimated expenses.) Tj
+/F1 9 Tf
+1 0 0 1 42 448 Tm
+(- RESTful APIs \(Node.js/Express.js\), responsive React.js UI, MongoDB persistence.) Tj
+/F1 4 Tf
+1 0 0 1 42 434.5 Tm
+( ) Tj
+/F2 10 Tf
+1 0 0 1 42 426 Tm
+(Disaster Mate - Disaster Preparedness Platform \(Oct 2025 - Dec 2025\)) Tj
+/F1 9 Tf
+1 0 0 1 42 411.5 Tm
+(- Full-stack platform with emergency info, weather updates and disaster assistance.) Tj
+/F1 9 Tf
+1 0 0 1 42 398 Tm
+(- Gemini API AI chatbot, Weather API integration, Node.js/Express.js, React.js + Tailwind, MongoDB.) Tj
+/F1 6 Tf
+1 0 0 1 42 384.5 Tm
+( ) Tj
+/F2 12 Tf
+1 0 0 1 42 374 Tm
+(TRAINING) Tj
+/F2 9.5 Tf
+1 0 0 1 42 357.5 Tm
+(Skill Development by LPU - Code Quest: Summer Bootcamp From Basics to Brilliance \(Jun - Jul 2025\)) Tj
+/F1 9 Tf
+1 0 0 1 42 343.5 Tm
+(- Core DSA, time/space complexity optimization, recursion, sorting, searching, coding challenges.) Tj
+/F1 6 Tf
+1 0 0 1 42 330 Tm
+( ) Tj
+/F2 12 Tf
+1 0 0 1 42 319.5 Tm
+(CERTIFICATES & ACHIEVEMENTS) Tj
+/F1 9.5 Tf
+1 0 0 1 42 303 Tm
+(- Cloud Computing - NPTEL \(Nov 2026\) | OCI AI Associate - Oracle \(Sept 2026\)) Tj
+/F1 9.5 Tf
+1 0 0 1 42 289 Tm
+(- Solved 190+ DSA problems on LeetCode \(May 2026\) & 150+ on GeeksforGeeks \(May 2026\)) Tj
+/F1 6 Tf
+1 0 0 1 42 275 Tm
+( ) Tj
+/F2 12 Tf
+1 0 0 1 42 264.5 Tm
+(EDUCATION) Tj
+/F1 9.5 Tf
+1 0 0 1 42 248 Tm
+(- Lovely Professional University, Punjab, India: B.Tech CSE, CGPA 7.10 \(Aug 2023 - Present\)) Tj
+/F1 9.5 Tf
+1 0 0 1 42 234 Tm
+(- DSHS High School, Siwan, Bihar: Intermediate, 62% \(Apr 2021 - Mar 2023\)) Tj
+/F1 9.5 Tf
+1 0 0 1 42 220 Tm
+(- DAV Centenary Public School, Siwan, Bihar: Matriculation, 84.8% \(Apr 2020 - Mar 2021\)) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000003906 00000 n 
+0000003976 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4051
+%%EOF

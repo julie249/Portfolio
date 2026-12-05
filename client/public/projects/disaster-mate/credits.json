@@ -1,0 +1,23 @@
+{
+  "project": "Disaster Mate",
+  "assets": [
+    {
+      "file": "cover.svg",
+      "type": "Illustration",
+      "author": "Portfolio Generated Vector",
+      "license": "MIT (Project Asset)"
+    },
+    {
+      "file": "screen-1.svg",
+      "type": "Illustration",
+      "author": "Portfolio Generated Vector",
+      "license": "MIT (Project Asset)"
+    },
+    {
+      "file": "screen-2.svg",
+      "type": "Illustration",
+      "author": "Portfolio Generated Vector",
+      "license": "MIT (Project Asset)"
+    }
+  ]
+}

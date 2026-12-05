@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: julie-portfolio-api
+    runtime: node
+    plan: free
+    buildCommand: npm install --prefix server
+    startCommand: npm run start --prefix server
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false
+      - key: CLIENT_URL
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: CONTACT_RECEIVER_EMAIL
+        value: rai.julie.993@gmail.com
+      - key: GITHUB_TOKEN
+        sync: false
